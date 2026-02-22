@@ -1,0 +1,4 @@
+langchain
+langchain-anthropic>=1.3.0
+langgraph
+python-dotenv
